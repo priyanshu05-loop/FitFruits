@@ -22,8 +22,8 @@ const AppNavigation: React.FC = () => {
       screenOptions={{ headerShown: false }}
     >
       <Stack.Screen name="Onboarding" component={OnboardingScreen} />
-      <Stack.Screen name="Signup" component={RegisterScreen} />
       <Stack.Screen name="Signin" component={LoginScreen} />
+      <Stack.Screen name="Signup" component={RegisterScreen} />
     </Stack.Navigator>
   );
 };

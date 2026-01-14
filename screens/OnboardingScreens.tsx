@@ -16,6 +16,7 @@ const { width, height } = Dimensions.get("window");
 /* 🔹 Define your navigation param list */
 type RootStackParamList = {
   Welcome: undefined;
+  Signin: undefined;
 };
 
 /* 🔹 Typed navigation */
@@ -26,7 +27,7 @@ const OnboardingScreen: React.FC = () => {
 
   const handleDone = (): void => {
     setItem("onboarded", "1");
-    navigation.navigate("Welcome");
+    navigation.navigate("Signin");
   };
 
   const DoneButton = (props: DoneButtonProps): JSX.Element => {
